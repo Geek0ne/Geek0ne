@@ -21,5 +21,5 @@
 </p>
 
 <p align="center">
-  <img src="https://count.getloli.com/@Geek0ne?theme=ai-1&padding=6&offset=0&align=top&scale=1&pixelated=1&darkmode=auto&num=168" width="400" alt="Moe Counter" />
+  <img src="https://count.getloli.com/@Geek0ne?theme=ai-1&padding=6&offset=0&align=top&scale=1&pixelated=1&darkmode=auto" width="400" alt="Moe Counter" />
 </p>
